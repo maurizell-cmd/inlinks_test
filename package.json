@@ -1,1 +1,15 @@
-{ "name": "inlinks_test", "version": "1.0.0", "description": "A test project for semantic linking", "main": "semantic-linker.js", "scripts": {}, "author": "", "license": "ISC" }
+{
+  "name": "inlinks_test",
+  "version": "1.0.0",
+  "description": "A test project for semantic linking - connects beauty PDPs to magazine content",
+  "main": "semantic-linker.js",
+  "scripts": {
+    "start": "node semantic-linker.js",
+    "test": "node test/semantic-linker.test.js"
+  },
+  "dependencies": {
+    "natural": "^8.1.1"
+  },
+  "author": "",
+  "license": "ISC"
+}
