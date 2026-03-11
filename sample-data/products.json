@@ -1,0 +1,62 @@
+[
+  {
+    "url": "/product/gucci-flora-gorgeous-jasmine",
+    "name": "Gucci Flora Gorgeous Jasmine",
+    "brand": "Gucci",
+    "category": "fragrance",
+    "ingredients": ["jasmine grandiflorum", "mandarin", "magnolia", "sandalwood"],
+    "notes": {
+      "top": ["mandarin", "pink pepper"],
+      "heart": ["jasmine grandiflorum", "magnolia"],
+      "base": ["sandalwood", "benzoin"]
+    }
+  },
+  {
+    "url": "/product/chanel-no5-eau-de-parfum",
+    "name": "Chanel No. 5 Eau de Parfum",
+    "brand": "Chanel",
+    "category": "fragrance",
+    "ingredients": ["rose", "ylang-ylang", "jasmine", "vetiver", "sandalwood"],
+    "notes": {
+      "top": ["aldehydes", "ylang-ylang", "neroli"],
+      "heart": ["rose", "jasmine", "iris"],
+      "base": ["vetiver", "sandalwood", "vanilla", "musk"]
+    }
+  },
+  {
+    "url": "/product/la-mer-moisturizing-cream",
+    "name": "La Mer Moisturizing Cream",
+    "brand": "La Mer",
+    "category": "skincare",
+    "ingredients": ["seaweed extract", "vitamin e", "sesame oil", "eucalyptus", "alfalfa", "sunflower", "citrus"],
+    "notes": {}
+  },
+  {
+    "url": "/product/drunk-elephant-protini-cream",
+    "name": "Drunk Elephant Protini Polypeptide Cream",
+    "brand": "Drunk Elephant",
+    "category": "skincare",
+    "ingredients": ["peptides", "pygmy waterlily", "soybean folic acid", "acetyl glutamine", "hyaluronic acid", "vitamin b5"],
+    "notes": {}
+  },
+  {
+    "url": "/product/tom-ford-oud-wood",
+    "name": "Tom Ford Oud Wood",
+    "brand": "Tom Ford",
+    "category": "fragrance",
+    "ingredients": ["oud", "rosewood", "cardamom", "sandalwood", "vetiver", "tonka bean"],
+    "notes": {
+      "top": ["rosewood", "cardamom", "chinese pepper"],
+      "heart": ["oud", "sandalwood", "vetiver"],
+      "base": ["tonka bean", "amber"]
+    }
+  },
+  {
+    "url": "/product/charlotte-tilbury-magic-cream",
+    "name": "Charlotte Tilbury Magic Cream",
+    "brand": "Charlotte Tilbury",
+    "category": "skincare",
+    "ingredients": ["hyaluronic acid", "vitamin c", "vitamin e", "rosehip oil", "aloe vera", "shea butter"],
+    "notes": {}
+  }
+]
